@@ -1,0 +1,6 @@
+.locale-nav{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.language-toggle{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:none!important;width:34px!important;height:34px!important;min-width:34px!important;padding:0!important;border:0!important;border-radius:50%!important;background:#dedede!important;color:#303030!important;font:16px/1 Arial,Helvetica,sans-serif!important;text-decoration:none!important;letter-spacing:0!important}
+.language-toggle:hover{background:#ccc!important}
+.language-toggle:focus-visible{outline:2px solid #555;outline-offset:4px}
+.unified-header .locale-nav>.header-back{display:flex;align-items:center}
+@media(max-width:600px){.locale-nav{gap:8px}.language-toggle{width:32px!important;height:32px!important;min-width:32px!important}.home-header{align-items:center}.home-contacts{gap:16px}}
