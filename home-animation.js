@@ -14,7 +14,7 @@ function preload() {
 
 function setup() {
   const w = document.getElementById("home-p5").clientWidth;
-  canvas = createCanvas(w, document.getElementById('home-p5').clientHeight, WEBGL);
+  canvas = createCanvas(w, document.getElementById('home-p5').clientHeight);
   radius = Math.min(w * .3, height * .55);
   fontSize = radius / 8;
   pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
@@ -80,9 +80,11 @@ function draw() {
     let scaleFactor = map(z, -radius, radius, 0.6, 1.3);
 
     push();
-    translate(x, y, z);
-
-    scale(scaleFactor);
+    // Same perspective as the CV ring, rendered without a WebGL dependency.
+    const cameraDistance = height / (2 * tan(PI / 6));
+    const perspective = cameraDistance / (cameraDistance - z);
+    translate(width / 2 + x * perspective, height / 2 + y * perspective);
+    scale(scaleFactor * perspective);
     fill(0, alpha);
     noStroke();
 
