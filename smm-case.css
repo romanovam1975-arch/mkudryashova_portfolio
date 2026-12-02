@@ -1,1 +1,9 @@
-*{box-sizing:border-box}body{margin:0}a{color:inherit}.smm-description{max-width:680px;color:#888;font-size:clamp(16px,1.7vw,24px);line-height:1.4}.smm-content{padding:0 4.5% 90px}.smm-section{margin:60px 0 110px}.smm-section h2{color:#333;font-size:clamp(26px,3vw,44px);font-weight:400;line-height:1.15;margin:0 0 44px}.smm-section h3{color:#888;font-size:clamp(16px,1.6vw,23px);font-weight:400;line-height:1.35;margin:54px 0 24px}.smm-section img{display:block;width:100%;height:auto}.smm-section video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#f5f5f5;margin:24px auto}.smm-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}.smm-pair video{aspect-ratio:9/16;margin:0;max-height:650px}.smm-section .smm-medium{width:75%;margin:40px auto}.smm-stories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;align-items:start}.smm-phones{display:flex;justify-content:center;align-items:start;gap:40px}.smm-phones img{width:32%;max-width:360px}.smm-poetry{aspect-ratio:3099/3250;overflow:hidden}.smm-poetry img{width:100%} @media(max-width:600px){.smm-content{padding:0 6% 40px}.smm-section{margin:32px 0 70px}.smm-section h2{margin-bottom:28px}.smm-section h3{margin-top:34px}.smm-pair{gap:16px;grid-template-columns:1fr}.smm-pair video{max-height:580px}.smm-stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.smm-phones{gap:16px}.smm-phones img{width:calc(50% - 8px)}.smm-section .smm-medium{width:100%}}
+/* SMM reuses the original VTB layout and shared course social-pair rules. */
+.smm-description{max-width:680px;color:#888;font-size:clamp(16px,1.7vw,24px);line-height:1.4}
+.smm-content{padding-bottom:90px}
+.smm-section{margin:60px 0 110px}
+.smm-group-title{color:#333;font-size:clamp(26px,3vw,44px);font-weight:400;line-height:1.15;margin:0 4.5% 44px}
+.smm-vtb{padding-bottom:0}
+.smm-vtb .section-heading h2{color:#888}
+.smm-course{display:flex;flex-direction:column}
+@media(max-width:700px){.smm-content{padding-bottom:40px}.smm-section{margin:32px 0 70px}.smm-group-title{margin:0 6% 28px}}
