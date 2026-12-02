@@ -1,6 +1,10 @@
 (() => {
 'use strict';
 const translations = {
+"Моушн коммуникации к научным лекциям":"Motion communications for science lectures",
+"Сторис к мероприятию «Чтецкий вечер»":"Stories for the Poetry Evening event",
+"Плакат 1":"Poster 1",
+"Плакат 2":"Poster 2",
 "Визуальные материалы курса":"Course visual materials",
 "СММ":"SMM",
 "Посты и сторис для брендов и событий":"Posts and stories for brands and events",
