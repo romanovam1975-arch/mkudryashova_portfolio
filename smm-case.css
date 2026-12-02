@@ -2,8 +2,16 @@
 .smm-description{max-width:680px;color:#888;font-size:clamp(16px,1.7vw,24px);line-height:1.4}
 .smm-content{padding-bottom:90px}
 .smm-section{margin:60px 0 110px}
-.smm-group-title{color:#333;font-size:clamp(26px,3vw,44px);font-weight:400;line-height:1.15;margin:0 4.5% 44px}
+.smm-group-title{color:#333;font-size:clamp(22px,2.5vw,36px);font-weight:400;line-height:1.15;margin:0 2.5% 44px}
 .smm-vtb{padding-bottom:0}
 .smm-vtb .section-heading h2{color:#888}
 .smm-course{display:flex;flex-direction:column}
-@media(max-width:700px){.smm-content{padding-bottom:40px}.smm-section{margin:32px 0 70px}.smm-group-title{margin:0 6% 28px}}
+@media(max-width:700px){.smm-content{padding-bottom:40px}.smm-section{margin:32px 0 70px}.smm-group-title{margin:0 2.5% 28px}}
+
+/* Align every text block with the case title, at 2.5% of the page width. */
+.project-smm .smm-vtb .section-heading{margin-left:2.5%;margin-right:2.5%}
+.project-smm .smm-vtb .section-heading h2{font-size:clamp(10px,1.4cqw,25px)}
+.smm-course-videos{container-type:inline-size;margin-top:5.3vw}
+.smm-course-videos video{display:block;width:48.4%;height:auto;object-fit:contain}
+.smm-course-videos .smm-video-first{margin-left:9.4%}
+.smm-course-videos .smm-video-second{margin:1.3cqw 0 0 40.8%}
